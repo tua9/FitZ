@@ -1,0 +1,29 @@
+# Build directories
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+
+# NetBeans private configs
+/nbproject/private/
+
+# IntelliJ IDEA
+/.idea/
+/*.iml
+
+# Eclipse
+/.settings/
+/.classpath
+/.project
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS specific
+.DS_Store
+Thumbs.db
